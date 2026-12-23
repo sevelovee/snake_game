@@ -1,0 +1,20 @@
+# Виртуальное окружение и кэши Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Локальные данные, генерируемые файлы и служебные файлы ОС/IDE
+/scores.db
+/assets/sounds/*.wav
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+
+# Не входят в публикуемый репозиторий
+/docs/
+/tools/
